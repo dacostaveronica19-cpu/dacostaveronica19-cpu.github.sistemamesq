@@ -6,7 +6,7 @@
    #/planejar  #/planos  #/sobre */
 (function () {
   "use strict";
-  const VERSAO_APP = "0.32";
+  const VERSAO_APP = "0.36";
 
   /* ---------- Segmentos e anos ---------- */
   // Para incluir um ano novo: carregar o arquivo de dados dele e preencher "dados" abaixo.
@@ -1119,11 +1119,12 @@
       ERER e Computação: ${integ}.</div>`; };
     $("#tela").innerHTML = `
       <h1>Sobre o app</h1>
-      <p class="sub">Versão de teste ${VERSAO_APP} · disponível: Anos Iniciais, 1º ao 3º ano.</p>
+      <p class="sub">Versão de teste ${VERSAO_APP} · disponível: Anos Iniciais, 1º ao 4º ano (4º ano em construção: propostas prontas de fevereiro a setembro).</p>
       <h2>Fontes</h2>
       ${linhaAno("iniciais/1", "1º ano", "EF01CO01 a 07 e EF01ERERMESQ01 a 04")}
       ${linhaAno("iniciais/2", "2º ano", "EF02CO01 a 06 e EF02ERERMESQ01 a 03")}
       ${linhaAno("iniciais/3", "3º ano", "EF03CO01 a 09, EF03COMESQ01 e 02 e EF03ERERMESQ01 e 02")}
+      ${linhaAno("iniciais/4", "4º ano", "EF04CO01 a 08, EF04COMESQ01 e 02 e EF04ERERMESQ01 e 02")}
       <div class="nota">ERER e Computação vêm do Currículo integrado de Computação e ERER de Mesquita. Códigos com "MESQ" ou ".RJ" são do município/estado.</div>
       <h2>Sugestões do app</h2>
       <div class="nota sup">As ligações de cada habilidade com ERER e Computação e as ideias de atividade foram criadas para este protótipo. Não são texto oficial e devem ser validadas pela equipe pedagógica.</div>
