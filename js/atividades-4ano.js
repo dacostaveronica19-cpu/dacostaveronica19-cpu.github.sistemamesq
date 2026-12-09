@@ -317,6 +317,288 @@
     ] }
   ];
 
+  /* ============================================================ MAIO */
+  if (P.mai) P.mai.sequencia = [
+    { titulo: "Semana 1 · Do campo à mesa", atividades: [
+      A("De onde vem a merenda? A turma escolhe um alimento da merenda e descobre, com a merendeira e as embalagens, de onde vem, quem planta, como chega e onde é vendido; desenha o caminho no mapa.", [
+        ["EF04GE04", "Reconhecer o que é do campo e da cidade e como um depende do outro (produtos, pessoas, informações).", "Explica uma dependência nos dois sentidos."],
+        ["EF04GE09MESQ", "Identificar como o produto circula e é consumido no campo e na cidade.", "Diz por onde o produto passa até chegar à escola."]], { dia: "Seg" }),
+      A("Escuta de fluência e leitura repetida: cada criança lê um minuto de um texto informativo sobre agricultura para o professor; depois, em duplas, leitura repetida do mesmo trecho e conversa sobre palavras e informações que o texto não diz com todas as letras.", [
+        ["EF35LP01", "Ler em silêncio e depois em voz alta, com precisão, ritmo e entonação.", "Registrar palavras lidas por minuto e precisão; comparar em julho."],
+        ["EF35LP05", "Descobrir pelo contexto o sentido de palavras do campo (estufa, colheita, adubo).", "Explica pela frase."],
+        ["EF35LP04", "Inferir informações do texto.", "Justifica com pista."]], { dia: "Ter" }),
+      A("Feira na sala: com encartes, a turma calcula preços de 2, 3, 5 e 10 unidades (proporcionalidade) e organiza tudo numa tabela de dupla entrada (produto × quantidade).", [
+        ["EF04MA06", "Resolver problemas de multiplicação com a ideia de proporcionalidade.", "Usa o preço de 1 para achar o de vários."],
+        ["EF04MA27", "Ler e escrever uma síntese da tabela de dupla entrada.", "Escreve duas conclusões corretas."]], { dia: "Qua" }),
+      A("Cadeia alimentar da horta: com cartões de seres vivos da horta e do pátio, montar cadeias alimentares, começando pela planta e pelo Sol, e discutir a água que a horta usa.", [
+        ["EF04CI04", "Construir cadeias alimentares simples, com o Sol como fonte de energia para as plantas.", "Começa pela planta e explica o papel do Sol."],
+        ["EF04CIMESQ02", "Reconhecer a importância da água para a vida e a produção de alimentos.", "Explica o que acontece com a horta sem água."]], { dia: "Qui" }),
+      A("Músicas do trabalho: ouvir cantos de trabalho do campo, cocos e cantigas de colheita de diferentes regiões (com origem indicada) e explorar ritmo, altura e intensidade (com o professor de Arte).", [
+        ["EF15AR13", "Apreciar gêneros musicais e reconhecer a função da música no trabalho.", "Diz para que a música servia no trabalho."],
+        ["EF15AR14", "Perceber e explorar ritmo, altura e intensidade.", "Acompanha o ritmo e varia a intensidade."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Ditado de 5 palavras com regras contextuais.", "Aplica a regra."],
+        ["EF35LP03", "Ideia central de um parágrafo sobre a horta.", "Resume."],
+        ["EF04MA02", "Decompor 63.050.", "Decompõe."],
+        ["EF04HI01", "Quem muda os lugares ao longo do tempo?", "Explica."],
+        ["EF04GE09", "A horta fica a que direção da sala?", "Responde."],
+        ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 2 · Trabalho no campo e na cidade", atividades: [
+      A("Entrevista com trabalhadores do campo e da cidade (familiares, feirantes, merendeira, porteiro): preparar o roteiro, entrevistar e comparar tarefas, horários e ferramentas; conversar sobre como o campo foi ocupado e transformado.", [
+        ["EF04GE07", "Comparar as características do trabalho no campo e na cidade.", "Aponta duas diferenças e uma semelhança."],
+        ["EF35LP10", "Usar a entrevista como gênero oral, com perguntas e escuta.", "Faz perguntas abertas e escuta."],
+        ["EF04HI05", "Relacionar o trabalho no campo às mudanças feitas na natureza.", "Dá um exemplo de mudança na natureza."]], { dia: "Seg" }),
+      A("Texto da entrevista em parágrafos: cada parágrafo um assunto; trocar nomes repetidos por pronomes; revisar ortografia com o cartaz de regras e o mural de palavras.", [
+        ["EF35LP09", "Organizar o texto em parágrafos por assunto.", "Cada parágrafo trata de um assunto."],
+        ["EF35LP14", "Usar pronomes pessoais, possessivos e demonstrativos para não repetir.", "Troca repetições por pronomes adequados."],
+        ["EF35LP07", "Revisar ortografia, concordância e pontuação.", "Corrige ao revisar."],
+        ["EF04LP01", "Revisar a grafia pelas regras de correspondência.", "Corrige pela regra."],
+        ["EF35LP13", "Conferir palavras frequentes do mural.", "Escreve de memória."]], { dia: "Ter" }),
+      A("Volta ao começo: na calculadora, somar e depois subtrair o mesmo número, multiplicar e depois dividir; usar a ideia para achar valores que faltam nas contas da feira.", [
+        ["EF04MA13", "Investigar com a calculadora as relações inversas entre adição e subtração.", "Explica por que volta ao número inicial."],
+        ["EF04MA04", "Usar as relações entre as operações para calcular e conferir.", "Confere com a operação inversa."]], { dia: "Qua" }),
+      A("A agricultura de Mesquita: com informações trazidas pela escola, fontes públicas e conversa com agricultores ou feirantes (se possível), a turma descobre o que se planta no município e marca no mapa áreas de produção agrícola.", [
+        ["EF04GE07MESQ", "Conhecer as especificidades da agricultura do município.", "Cita um produto e quem produz."],
+        ["EF04GE10MESQ", "Reconhecer e localizar espaços de produção agrícola do município.", "Marca no mapa com legenda."]], { dia: "Qui" }),
+      A("Jogo ou esporte? Experimentar um jogo popular e um esporte com regras oficiais; comparar o que muda e criar uma regra nova para que todos participem (com o professor de Ed. Física).", [
+        ["EF35EF06", "Diferenciar jogo e esporte e suas características.", "Explica uma diferença."],
+        ["EF35EF02.RJ", "Criar e experimentar novas regras para a inclusão de todos.", "Propõe regra que inclui."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF35LP01", "Ler de novo o trecho da semana passada para um colega.", "Lê com mais ritmo."],
+        ["EF04MA06", "3 kg custam R$ 12; quanto custam 5 kg?", "Calcula."],
+        ["EF04CI04", "Monte uma cadeia com capim, gafanhoto e sapo.", "Monta."],
+        ["EF04HI01", "Uma mudança e uma permanência do bairro desde abril.", "Lembra."],
+        ["EF04GE04", "Uma coisa que a cidade recebe do campo e uma que o campo recebe da cidade.", "Responde."],
+        ["EF04ER01", "Um rito do cotidiano.", "Dá exemplo."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 3 · Receitas, transformações e verbetes", atividades: [
+      A("Do trigo ao pão: etapas da produção, da plantação à padaria, e os meios de transporte que levam a farinha; comparar com o tempo em que tudo era feito perto de casa.", [
+        ["EF04GE08", "Descrever produção (transformação da matéria-prima), circulação e consumo.", "Ordena as etapas e diz onde ocorre cada uma."],
+        ["EF04HI06", "Identificar mudanças no transporte de mercadorias.", "Compara antes e hoje."]], { dia: "Seg" }),
+      A("Experimento do pão: fatias em saquinhos com e sem umidade, no claro e no escuro, na geladeira e fora; observar por alguns dias e registrar em relatório com tabela.", [
+        ["EF04CI02", "Testar e relatar transformações de materiais expostos a calor, frio, luz e umidade.", "Relaciona a condição à transformação."],
+        ["EF04LP21", "Registrar o experimento em relatório com tabela.", "O relatório tem previsão, registro e conclusão."]], { dia: "Ter" }),
+      A("Receita é algoritmo: alguém da comunidade ou da cozinha da escola ensina o preparo de um prato de origem africana ou indígena presente na cidade (com o nome da origem). A turma escreve os passos com repetições ('para cada porção, mexa 10 vezes'), grava um tutorial e calcula a receita em dobro e em triplo.", [
+        ["EF04COMESQ01", "Descrever o processo cultural com sequência e repetições aninhadas.", "O algoritmo tem repetição dentro de repetição."],
+        ["EF04LP12", "Planejar e produzir o tutorial da receita em vídeo ou áudio.", "O tutorial tem ingredientes, passos e dica."],
+        ["EF04MA11", "Dobrar e triplicar as quantidades e observar as sequências de múltiplos.", "Completa a sequência de múltiplos."]], { dia: "Qua" }),
+      A("Dicionário e enciclopédia: procurar 'fermento', 'massa', 'colheita' e escolher o sentido que serve ao texto; escrever o verbete de um alimento para a enciclopédia da turma, cuidando da concordância (as massas fermentadas).", [
+        ["EF04LP03", "Localizar palavras no dicionário e escolher o significado mais adequado ao contexto.", "Escolhe o sentido certo e explica."],
+        ["EF04LP22", "Produzir verbete de enciclopédia infantil.", "Tem título, definição e curiosidade."],
+        ["EF04LP07", "Fazer concordar artigo, substantivo e adjetivo.", "Corrige grupos que não combinam."],
+        ["EF35LP12", "Tirar dúvidas de grafia no dicionário.", "Consulta quando tem dúvida."]], { dia: "Qui" }),
+      A("Comida que marca a vida: em muitas tradições, nascimento, casamento e despedida dos mortos têm ritos com alimentos partilhados. A turma conhece exemplos de tradições diferentes, nomeadas, e conversa sobre o sentido de partilhar.", [
+        ["EF04ER03", "Caracterizar ritos de passagem (nascimento, casamento e morte) em diferentes grupos religiosos.", "Explica o sentido de um rito de passagem com respeito."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF35LP09", "Separar um texto em parágrafos.", "Separa por assunto."],
+        ["EF04LP05", "Pontuar uma fala com dois-pontos e travessão.", "Pontua."],
+        ["EF04MA13", "Some 345 e depois subtraia 345.", "Explica."],
+        ["EF04MA27", "Uma conclusão da tabela da feira.", "Escreve."],
+        ["EF04HI05", "Um efeito do trabalho no campo na natureza.", "Lembra."],
+        ["EF04GE07", "Uma diferença entre trabalho no campo e na cidade.", "Lembra."],
+        ["EF04CIMESQ02", "Por que a horta precisa de água limpa?", "Explica."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 4 · Indústria e consumo", atividades: [
+      A("Indústria por perto: visita a uma indústria local (se a escola puder organizar) ou entrevista com quem trabalha em uma; antes, a turma busca informações com o professor e prepara perguntas.", [
+        ["EF04GE08MESQ", "Visitar ou conhecer de perto uma indústria local.", "Faz uma pergunta preparada e registra a resposta."],
+        ["EF35LP17", "Buscar e selecionar informações sobre a indústria com o apoio do professor.", "Seleciona informação útil."],
+        ["EF04GE08", "Relacionar a indústria à transformação de matérias-primas.", "Diz qual matéria-prima é transformada."]], { dia: "Seg" }),
+      A("Hora do conto: leitura autônoma de um conto sobre comida, feira ou campo; leitura em voz alta de um trecho escolhido, com ensaio antes.", [
+        ["EF35LP21", "Ler textos literários de forma autônoma e dizer preferências.", "Diz por que gostou ou não."],
+        ["EF35LP01", "Ler em voz alta com fluência o trecho ensaiado.", "Lê com ritmo e entonação."],
+        ["EF35LP05", "Inferir o sentido de expressões do conto.", "Explica pelo contexto."]], { dia: "Ter" }),
+      A("O que a turma consome: gráfico de colunas com os alimentos mais consumidos no lanche; olhar o código de barras das embalagens e descobrir que ele guarda dados em código para a máquina ler.", [
+        ["EF04MA27", "Analisar dados em gráfico de colunas e escrever síntese.", "Escreve o que é mais e menos consumido."],
+        ["EF04CO04", "Entender que o código de barras é uma forma de codificar dados para a máquina.", "Explica que as barras guardam números."],
+        ["EF04MA06", "Calcular o total de embalagens consumidas por semana pela turma.", "Usa multiplicação."]], { dia: "Qua" }),
+      A("Água que produz alimento: quanto de água é preciso para produzir alimentos? A turma calcula, com dados de fontes públicas trazidos pela escola, e discute por que as primeiras comunidades se fixaram perto de rios.", [
+        ["EF04CIMESQ02", "Relacionar o uso e a preservação da água à produção de alimentos.", "Explica o cuidado com a água na produção."],
+        ["EF04HI04", "Relacionar a fixação das primeiras comunidades à natureza (rios, terra fértil).", "Explica por que se fixaram perto da água."]], { dia: "Qui" }),
+      A("Colagem com rótulos: a turma cria uma colagem com embalagens e rótulos sobre o caminho dos alimentos (com o professor de Arte).", [
+        ["EF15AR04", "Experimentar a colagem como forma de expressão.", "Organiza a colagem com intenção."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Completar palavras com c/qu, g/gu.", "Aplica a regra."],
+        ["EF35LP07", "Corrigir uma frase com erro de concordância e pontuação.", "Corrige."],
+        ["EF04MA11", "Múltiplos de 6 até 60.", "Completa."],
+        ["EF04CI04", "O papel do Sol na cadeia alimentar.", "Explica."],
+        ["EF04HI06", "Como o pão chega à padaria hoje e antes?", "Compara."],
+        ["EF04ER03", "Um rito de passagem e seu sentido.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] }
+  ];
+
+  /* ============================================================ JUNHO */
+  if (P.jun) P.jun.sequencia = [
+    { titulo: "Semana 1 · Por que as pessoas migram?", atividades: [
+      A("Por que as pessoas migram? A turma lista motivos (trabalho, estudo, família, guerra, seca, escravização forçada) em tempos e lugares diferentes e discute o que muda nos lugares onde as pessoas chegam, inclusive na nossa cidade.", [
+        ["EF04HI09", "Identificar motivações das migrações em diferentes tempos e avaliar o papel da migração nos lugares de destino.", "Cita duas motivações e um efeito no destino."],
+        ["EF04HI11", "Analisar se a migração trouxe mudanças para a sociedade onde a turma vive.", "Dá um exemplo do bairro ou da cidade."]], { dia: "Seg" }),
+      A("Leitura de uma narrativa de migração (livro do acervo): cenário, personagens, narrador e o que o texto deixa perceber sobre os sentimentos de quem chega; leitura em voz alta de um trecho.", [
+        ["EF35LP26", "Ler narrativas observando enredo, tempo, espaço, personagens e narrador.", "Identifica os elementos."],
+        ["EF35LP04", "Inferir sentimentos e intenções não ditos.", "Justifica com pista."],
+        ["EF35LP01", "Ler um trecho em voz alta com fluência.", "Lê com ritmo."]], { dia: "Ter" }),
+      A("Mala de viagem: com 3 camisetas e 4 bermudas, quantas roupas? E com 2 mochilas? A turma desenha, faz árvore e tabela; depois, desafios de número escondido.", [
+        ["EF04MA08", "Resolver problemas de contagem com combinações.", "Lista todas sem repetir."],
+        ["EF04MA15", "Descobrir o número desconhecido numa igualdade.", "Usa a operação inversa."]], { dia: "Qua" }),
+      A("A cozinha das migrações: pratos trazidos por diferentes grupos (com a origem nomeada); observar misturas dos ingredientes e o que o calor muda (o professor faz o que envolve fogo); discutir como o lugar de origem aparece na comida.", [
+        ["EF04CI01", "Identificar misturas nos ingredientes e seus componentes.", "Diz os componentes da mistura."],
+        ["EF04CI03", "Identificar mudanças reversíveis e não reversíveis no preparo.", "Classifica e justifica."],
+        ["EF04HI03MESQ", "Relacionar a formação das culturas ao espaço ocupado (ingredientes do lugar de origem).", "Liga um ingrediente ao lugar de origem."]], { dia: "Qui" }),
+      A("Lutas de matriz africana e indígena: capoeira e huka-huka (povos do Alto Xingu), com contexto, rituais de respeito e regras de segurança (com o professor de Ed. Física).", [
+        ["EF35EF13", "Experimentar lutas de matriz africana e indígena.", "Participa respeitando as regras."],
+        ["EF35EF15", "Identificar características das lutas e diferenciar luta de briga.", "Explica a diferença."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP02", "Escrever palavras com ditongo reduzido na fala.", "Escreve certo."],
+        ["EF35LP09", "Dividir um texto em parágrafos.", "Divide."],
+        ["EF04MA06", "Proporção: 2 pacotes = 16 balas; 6 pacotes?", "Calcula."],
+        ["EF04MA02", "Decompor 40.708 de dois jeitos.", "Decompõe."],
+        ["EF04GE04", "Uma ligação entre campo e cidade.", "Lembra."],
+        ["EF04ER03", "Um rito de passagem.", "Explica com respeito."],
+        ["EF04CIMESQ02", "Água e produção de alimentos.", "Lembra."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 2 · Quem formou o Brasil", atividades: [
+      A("Painel dos povos que formaram o Brasil: povos indígenas (nomeados), portugueses, africanos de diferentes regiões trazidos à força e imigrantes de outros países; o que cada grupo trouxe para a língua, a comida, o trabalho e a música; lideranças negras e indígenas que resistiram e garantiram direitos, com fonte.", [
+        ["EF04HI10", "Analisar os fluxos populacionais e suas contribuições para a sociedade brasileira.", "Cita a contribuição de dois povos."],
+        ["EF04ERERMESQ01", "Identificar e documentar o protagonismo de lideranças negras e indígenas, locais e nacionais.", "Conta a trajetória de uma liderança com respeito e fonte."]], { dia: "Seg" }),
+      A("Narrativa de chegada: cada criança cria uma narrativa ficcional de alguém que chega a uma nova cidade, com cenário, conflito, resolução e diálogos com travessão; revisão de pronomes e de palavras com ditongo.", [
+        ["EF35LP25", "Criar narrativa ficcional com detalhes, sequência de eventos e marcadores de tempo, espaço e fala.", "Tem conflito e resolução."],
+        ["EF35LP08", "Usar pronomes e conectivos (depois, porque, mas) para dar coesão.", "Usa conectivos variados."],
+        ["EF04LP05", "Pontuar diálogos com dois-pontos e travessão.", "Pontua as falas."],
+        ["EF04LP02", "Escrever certo palavras com ditongo que a fala reduz.", "Escreve peixe, beijo, outro."]], { dia: "Ter" }),
+      A("Qual sai mais? Sorteios com bolinhas de cores em quantidades diferentes: prever, sortear, registrar e explicar; balança de igualdades com os resultados.", [
+        ["EF04MA26", "Identificar o resultado com mais chance, sem usar frações.", "Explica pela quantidade de bolinhas."],
+        ["EF04MA14", "Manter a igualdade somando ou subtraindo o mesmo dos dois lados.", "Mantém o equilíbrio."]], { dia: "Qua" }),
+      A("Territórios indígenas e quilombolas: ler mapas oficiais, conhecer um povo indígena e uma comunidade quilombola pelo nome e discutir por que a demarcação é um direito; com informações da escola, territórios e características étnico-culturais de Mesquita.", [
+        ["EF04GE06", "Identificar territórios étnico-culturais e reconhecer a legitimidade da demarcação.", "Explica por que o território é um direito."],
+        ["EF04GE06MESQ", "Identificar territórios do município com suas características étnico-culturais.", "Cita um lugar e sua importância."]], { dia: "Qui" }),
+      A("Brincadeiras, histórias e patrimônio de diferentes matrizes: brinquedos e brincadeiras indígenas e africanas (com o povo ou a região de origem) e a conversa sobre o que é patrimônio cultural (com o professor de Arte).", [
+        ["EF15AR24", "Experimentar brinquedos, brincadeiras e histórias de diferentes matrizes.", "Brinca e diz a origem."],
+        ["EF15AR25", "Valorizar o patrimônio cultural material e imaterial, com suas matrizes indígenas e africanas.", "Explica por que é patrimônio."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Ditado de 5 palavras da narrativa.", "Aplica a regra."],
+        ["EF35LP03", "Ideia central da narrativa lida.", "Resume."],
+        ["EF35LP01", "Reler em voz alta o trecho da segunda-feira passada.", "Lê com fluência."],
+        ["EF04MA08", "Quantas combinações com 2 sucos e 3 lanches?", "Calcula."],
+        ["EF04CI01", "Uma mistura da cozinha.", "Lembra."],
+        ["EF04HI09", "Uma motivação para migrar.", "Lembra."],
+        ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 3 · Mesquita, o Rio e o Brasil", atividades: [
+      A("Encaixe dos territórios: distrito, município, estado e grande região, com mapas em escalas diferentes; de que estados e regiões vieram as famílias que migraram para cá (quem quiser contar).", [
+        ["EF04GE05", "Distinguir unidades político-administrativas, fronteiras e hierarquia, localizando os lugares de vivência.", "Ordena do menor ao maior e localiza."],
+        ["EF04HI11", "Relacionar a migração interna às mudanças na cidade.", "Dá exemplo."]], { dia: "Seg" }),
+      A("O que dizem sobre a Baixada? A turma compara uma notícia de fora com relatos de moradores, confere quem publicou e com que intenção, identifica estereótipos e prepara um debate sobre um tema da comunidade, com argumentos e respeito aos jeitos de falar.", [
+        ["EF35LP15", "Opinar e defender ponto de vista sobre tema da escola ou da comunidade com argumentos.", "Defende com argumento e escuta o outro."],
+        ["EF04COMESQ02", "Avaliar a confiabilidade de fontes sobre a Baixada e combater estereótipos.", "Diz quem produziu e identifica um estereótipo."],
+        ["EF35LP11", "Respeitar as variedades da fala no debate.", "Não corrige nem ri do jeito de falar."]], { dia: "Ter" }),
+      A("Restos iguais: distribuir objetos em grupos de 4 e descobrir quais quantidades sobram 1; escrever igualdades com números escondidos.", [
+        ["EF04MA12", "Investigar grupos de números com o mesmo resto.", "Descreve a regra."],
+        ["EF04MA15", "Achar o número desconhecido.", "Resolve e explica."]], { dia: "Qua" }),
+      A("Muitos nomes para o sagrado: roda de conversa sobre como as pessoas da comunidade chamam e representam o sagrado (quem quiser contar), sem hierarquizar e respeitando quem não tem religião.", [
+        ["EF04ER06", "Identificar nomes, significados e representações de divindades no contexto familiar e comunitário.", "Fala com respeito das diferentes representações."]], { dia: "Qui" }),
+      A("Teatro de chegada: ler um texto dramático curto, perceber que ele é escrito para ser encenado (falas, rubricas) e improvisar em grupo a cena de uma família que chega à cidade (com o professor de Arte).", [
+        ["EF35LP24", "Identificar funções e organização do texto dramático.", "Explica para que servem as rubricas."],
+        ["EF15AR20", "Experimentar improvisação teatral colaborativa.", "Contribui com a cena do grupo."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP02", "Ditado com ai, ei, ou.", "Escreve certo."],
+        ["EF35LP25", "Uma parte da sua narrativa: qual era o conflito?", "Lembra."],
+        ["EF04MA26", "Qual cor tem mais chance de sair?", "Explica."],
+        ["EF04CI03", "Uma mudança que não volta atrás na cozinha.", "Lembra."],
+        ["EF04HI10", "Uma contribuição de um povo para o Brasil.", "Lembra."],
+        ["EF04HI01", "O que a migração mudou e o que permaneceu na cidade?", "Explica."],
+        ["EF04GE06", "Por que a demarcação é um direito?", "Explica."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 4 · A pesquisa da turma e a tecnologia que cuida", atividades: [
+      A("Tecnologia que cuida: tratamento de água e de esgoto, reflorestamento, energia solar. Para que servem, quem se beneficia e o que a cidade pode fazer.", [
+        ["EF04GE05MESQ", "Valorizar o uso da técnica e da tecnologia para conservar o ambiente e a qualidade de vida.", "Explica o benefício de uma tecnologia."],
+        ["EF04CIMESQ02", "Relacionar o tratamento da água à vida e à produção de alimentos.", "Explica por que tratar a água."]], { dia: "Seg" }),
+      A("Pesquisa da turma: formulário anônimo sobre a origem das famílias e dos avós (estado ou país), combinando antes como os dados serão guardados e usados; tabela e conclusões sobre a migração na turma.", [
+        ["EF04CO07", "Demonstrar postura ética na coleta, guarda e uso dos dados.", "Respeita o anonimato e explica o combinado."],
+        ["EF04MA27", "Organizar os dados em tabela e escrever a síntese.", "A síntese bate com a tabela."],
+        ["EF04HI11", "Analisar as mudanças associadas à migração na turma e na cidade.", "Tira uma conclusão."]], { dia: "Ter" }),
+      A("Cálculo esperto com os dados da pesquisa: somar os totais trocando a ordem, decompondo e conferindo com a operação inversa.", [
+        ["EF04MA05", "Usar propriedades das operações para calcular.", "Escolhe um jeito rápido e explica."],
+        ["EF04MA04", "Conferir com a operação inversa.", "Confere."]], { dia: "Qua" }),
+      A("Poemas de saudade e de chegada: ler poemas sobre a terra natal e a cidade nova, observar rimas e divisão dos versos, ensaiar e declamar; atenção aos acentos das palavras do poema.", [
+        ["EF35LP23", "Apreciar poemas observando rimas e divisão em versos e estrofes.", "Aponta rimas e estrofes."],
+        ["EF35LP28", "Declamar com entonação, postura e interpretação.", "Declama com expressão."],
+        ["EF04LP04", "Acentuar paroxítonas do poema (saudável, possível).", "Acentua corretamente."]], { dia: "Qui" }),
+      A("Carta ao jornal do bairro: a turma escolhe um problema ambiental da cidade e escreve carta de reclamação com proposta de solução, revisando a concordância do verbo e a ortografia.", [
+        ["EF04LP11", "Produzir carta de reclamação com problema, opinião, argumentos e proposta.", "Tem argumento e proposta."],
+        ["EF04LP06", "Revisar a concordância verbal.", "Corrige verbos."],
+        ["EF35LP07", "Revisar ortografia e pontuação.", "Corrige ao revisar."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Corrigir 3 palavras do rascunho.", "Corrige e explica."],
+        ["EF35LP13", "Ditado relâmpago do mural.", "Escreve de memória."],
+        ["EF04MA12", "Quais números deixam resto 1 na divisão por 4?", "Responde."],
+        ["EF04HI09", "Uma motivação para migrar.", "Lembra."],
+        ["EF04GE05", "Do menor ao maior: Brasil, Mesquita, Sudeste, Rio de Janeiro.", "Ordena."],
+        ["EF04ER06", "Respeito às diferentes formas de chamar o sagrado.", "Explica."]], { dia: "Sex", tipo: "retomada" })
+    ] }
+  ];
+
+  /* ============================================================ JULHO */
+  if (P.jul) P.jul.sequencia = [
+    { titulo: "Semana 1 · Formas, áreas e a maquete", atividades: [
+      A("Caixas que viram prédios: montar prismas e pirâmides a partir de planificações, contar faces, vértices e arestas numa tabela e começar a maquete coletiva da cidade (com o professor de Arte).", [
+        ["EF04MA17", "Associar prismas e pirâmides às planificações e comparar atributos.", "Associa e completa a tabela."],
+        ["EF15AR05", "Criar coletivamente em artes visuais, explorando espaços da escola.", "Colabora com o grupo."]], { dia: "Seg" }),
+      A("Área em pixels: desenhar figuras na malha, contar a área em quadradinhos e metades, achar figuras diferentes com a mesma área e transformá-las em imagem codificada (1 = pintado, 0 = em branco).", [
+        ["EF04MA21", "Medir e comparar áreas em malha quadriculada.", "Mostra duas figuras de formatos diferentes com a mesma área."],
+        ["EF04CO05", "Codificar uma imagem em pixels (0 e 1).", "O colega reconstrói a imagem pelo código."]], { dia: "Ter" }),
+      A("Narrativas de diferentes tradições: leitura de mitos de criação e narrativas sagradas de tradições diferentes (indígenas, africanas, judaico-cristãs e outras, nomeadas), com leitura fluente em voz alta e conversa sobre o respeito às ideias de cada tradição.", [
+        ["EF35LP26", "Ler narrativas observando enredo, personagens e narrador.", "Identifica os elementos."],
+        ["EF35LP01", "Ler em voz alta com fluência.", "Lê com ritmo e entonação."],
+        ["EF04ER07", "Reconhecer e respeitar as ideias de divindades de diferentes tradições.", "Fala das narrativas sem dizer qual é a certa."]], { dia: "Qua" }),
+      A("Maquete da cidade: campo e cidade ligados por estradas e rios, a horta e o parque com uma cadeia alimentar representada e uma placa com o que mudou na cidade ao longo do tempo.", [
+        ["EF04GE04", "Representar a interdependência do campo e da cidade.", "Mostra um fluxo entre campo e cidade."],
+        ["EF04CI04", "Representar uma cadeia alimentar do lugar.", "Explica a cadeia na maquete."],
+        ["EF04HI01", "Mostrar mudanças e permanências da cidade.", "Explica uma mudança."]], { dia: "Qui" }),
+      A("Ginástica em grupo: equilíbrios, saltos e giros combinados numa pequena apresentação coletiva, planejada e ensaiada (com o professor de Ed. Física).", [
+        ["EF35EF07", "Experimentar combinações de elementos da ginástica geral.", "Executa a combinação."],
+        ["EF35EF08", "Planejar estratégias para a apresentação coletiva.", "Propõe solução para um desafio do grupo."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Ditado de 5 palavras.", "Aplica a regra."],
+        ["EF35LP07", "Revisar uma frase.", "Corrige."],
+        ["EF04MA06", "4 fileiras de 9 cadeiras.", "Calcula."],
+        ["EF04CI02", "O que aconteceu com o pão no escuro e úmido?", "Lembra."],
+        ["EF04HI11", "Uma mudança trazida pela migração.", "Lembra."],
+        ["EF04GE06MESQ", "Um território com característica étnico-cultural em Mesquita.", "Lembra com respeito."],
+        ["EF04ER03", "Um rito de passagem.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 2 · Revisão e avaliação do 2º bimestre", tipo: "avaliacao", atividades: [
+      A("Escuta de fluência (a mesma de maio, com outro texto) e sondagem de escrita: ler um minuto em voz alta, responder a uma pergunta de inferência e escrever um parágrafo revisado.", [
+        ["EF35LP01", "Leitura em voz alta de um minuto.", "Comparar com maio e marcar o andamento."],
+        ["EF35LP04", "Pergunta de inferência.", "Comparar com abril."],
+        ["EF04LP01", "Ditado com regras.", "Comparar com abril."],
+        ["EF35LP13", "Palavras frequentes.", "Comparar."],
+        ["EF35LP07", "Parágrafo revisado.", "Revisa ortografia e concordância."]], { dia: "Seg", tipo: "avaliacao" }),
+      A("Circuito de Matemática: decomposição, proporção, operações inversas, combinações, chances e planificações.", [
+        ["EF04MA02", "Estação da decomposição.", "Decompõe."],
+        ["EF04MA06", "Estação da proporção.", "Resolve."],
+        ["EF04MA13", "Estação da calculadora.", "Explica a operação inversa."],
+        ["EF04MA08", "Estação das combinações.", "Lista todas."],
+        ["EF04MA26", "Estação do sorteio.", "Explica a chance."],
+        ["EF04MA17", "Estação das planificações.", "Associa."]], { dia: "Ter", tipo: "avaliacao" }),
+      A("Circuito das outras áreas: cadeia alimentar, transformações dos materiais, migrações, campo e cidade, territórios e ritos.", [
+        ["EF04CI04", "Montar uma cadeia alimentar.", "Monta e explica."],
+        ["EF04CI02", "Explicar uma transformação.", "Explica."],
+        ["EF04HI09", "Uma motivação para migrar.", "Explica."],
+        ["EF04HI10", "Contribuição de um povo.", "Explica."],
+        ["EF04GE04", "Campo e cidade.", "Explica."],
+        ["EF04GE06", "Territórios indígenas e quilombolas.", "Explica."],
+        ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Qua", tipo: "avaliacao" }),
+      A("Portfólio e autoavaliação: a entrevista, o relatório do pão, a narrativa, a carta e a maquete; cada criança escolhe um trabalho e diz o que aprendeu e o que quer melhorar.", [
+        ["EF35LP25", "Reler a própria narrativa.", "Reconhece o avanço."],
+        ["EF04HI01", "Rever as mudanças da cidade na maquete.", "Conta o que aprendeu."],
+        ["EF15AR05", "Rever a criação coletiva da maquete e dialogar sobre ela.", "Explica escolhas do grupo."]], { dia: "Qui", tipo: "avaliacao" }),
+      A("Mostra do semestre: a maquete, os poemas declamados e os tutoriais para outra turma; a turma explica o caminho do alimento e as histórias de chegada.", [
+        ["EF35LP28", "Declamar um poema.", "Declama com expressão."],
+        ["EF04GE05", "Explicar onde fica Mesquita no estado, na região e no Brasil.", "Explica o encaixe."],
+        ["EF04MA21", "Mostrar figuras com a mesma área.", "Explica."]], { dia: "Sex", tipo: "avaliacao" })
+    ] }
+  ];
+
   /* ------------------------------------------------------------------------------------------------
      A lista "habilidades" de cada mês = habilidades das atividades novas (não retomadas, não avaliação), na ordem.
      Assim nenhuma habilidade do mês fica sem atividade. */

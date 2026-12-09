@@ -6,7 +6,7 @@
    #/planejar  #/planos  #/sobre */
 (function () {
   "use strict";
-  const VERSAO_APP = "0.34";
+  const VERSAO_APP = "0.35";
 
   /* ---------- Segmentos e anos ---------- */
   // Para incluir um ano novo: carregar o arquivo de dados dele e preencher "dados" abaixo.
@@ -1119,7 +1119,7 @@
       ERER e Computação: ${integ}.</div>`; };
     $("#tela").innerHTML = `
       <h1>Sobre o app</h1>
-      <p class="sub">Versão de teste ${VERSAO_APP} · disponível: Anos Iniciais, 1º ao 4º ano (4º ano em construção: propostas prontas de fevereiro a abril).</p>
+      <p class="sub">Versão de teste ${VERSAO_APP} · disponível: Anos Iniciais, 1º ao 4º ano (4º ano em construção: propostas prontas de fevereiro a julho).</p>
       <h2>Fontes</h2>
       ${linhaAno("iniciais/1", "1º ano", "EF01CO01 a 07 e EF01ERERMESQ01 a 04")}
       ${linhaAno("iniciais/2", "2º ano", "EF02CO01 a 06 e EF02ERERMESQ01 a 03")}
