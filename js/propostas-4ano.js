@@ -347,6 +347,114 @@ Object.assign(window.PROPOSTAS_4ANO, {
   }
 });
 
+/* ---------------------------------------------------------------- 3º bimestre (agosto e setembro) */
+Object.assign(window.PROPOSTAS_4ANO, {
+  ago: {
+    semanas: 4,
+    pergunta: "Como as notícias chegavam às pessoas antigamente e como chegam hoje, e como a turma pode fazer o seu próprio jornal?",
+    justificativa: "No 3º bimestre, História trata das transformações dos meios de comunicação (EF04HI08), das tecnologias e das mudanças na vida das pessoas (EF04HI06MESQ, EF04HI07MESQ) e da influência das antigas comunidades no presente (EF04HI04MESQ). Português pede o jornal falado e a entrevista (EF04LP17), o discurso direto e indireto (EF35LP30), as cartas de leitores (EF04LP10), as apresentações orais (EF35LP18, EF35LP19, EF35LP20) e os sufixos (EF04LP08). Matemática traz a pesquisa com tabelas e gráficos (EF04MA28), o tempo em horas e minutos (EF04MA22), a divisão (EF04MA07), os ângulos e a simetria (EF04MA18, EF04MA19). Geografia compara tipos de mapas (EF04GE10, EF04GE11MESQ) e as culturas presentes nos lugares de vivência (EF04GE01); Ciências começa as células (EF04CIMESQ03).",
+    objetivos: [
+      "Comparar como as notícias circulavam na cultura oral, na imprensa, no rádio, na TV e na internet.",
+      "Produzir um jornal da turma (mural e falado), com notícia, entrevista e cartas de leitores.",
+      "Fazer uma pesquisa com as famílias e apresentar os dados em tabela e gráfico.",
+      "Comparar mapas de tipos diferentes e dizer quem os fez e para quê.",
+      "Observar células e registrar a observação em relatório com desenho e tabela."
+    ],
+    habilidades: [],
+    conexoes: [
+      { titulo: "Do mensageiro ao celular", ids: ["EF04HI08", "EF04HI07MESQ", "EF04HI06MESQ", "EF04HI04MESQ"],
+        texto: "A turma monta uma linha do tempo da comunicação (contadores de histórias e griôs, cartas, jornal impresso, rádio, TV, internet) e conversa sobre quem tinha acesso a cada meio. As entrevistas com avós e vizinhos mostram como a vida das pessoas mudou." },
+      { titulo: "O jornal da turma", ids: ["EF04LP17", "EF35LP30", "EF04LP10", "EF35LP20", "EF04CO06"],
+        texto: "Notícias, entrevistas e cartas de leitores viram um jornal mural e um jornal falado gravado. Computação entra com o uso de ferramentas digitais para criar o conteúdo (EF04CO06); Arte, com a vinheta sonora e as fotos." },
+      { titulo: "Pesquisa: como sua família se informa?", ids: ["EF04MA28", "EF04MA07", "EF04HI08"],
+        texto: "A turma pergunta às famílias por onde recebem notícias (rádio, TV, celular, conversa) e organiza os dados em tabela e gráfico de colunas; a divisão aparece ao repartir jornais e tarefas." },
+      { titulo: "Mapas e lugares das notícias", ids: ["EF04GE10", "EF04GE11MESQ", "EF04GE09", "EF04GE01"],
+        texto: "As notícias são localizadas em mapas diferentes (político, rodoviário, de bairro, digital), comparando quem os fez e para que servem. A turma marca nos lugares de vivência elementos de culturas diferentes." }
+    ],
+    fora: "",
+    criticas: ["EF35LP04", "EF04LP01", "EF04MA02", "EF04MA06"],
+    integracao: "Computação: EF04CO06 (usar ferramentas digitais para criar o jornal: texto, foto, áudio). ERER: na linha do tempo da comunicação, a tradição oral de povos indígenas e africanos (griôs) aparece como forma de guardar e transmitir conhecimento, nomeando o povo, e não como coisa do passado; EF04GE01 valoriza as contribuições de cada cultura nos lugares de vivência.",
+    nota: "A gravação do jornal falado pode ser feita com o celular do professor ou o computador da escola; sem internet, o jornal vira mural e apresentação ao vivo.",
+    metodologias: [
+      "Projeto do jornal da turma com papéis que se revezam (repórter, redator, revisor, diagramador, apresentador).",
+      "Linha do tempo coletiva com imagens e relatos.",
+      "Pesquisa com as famílias e organização de dados.",
+      "Observação com lupa ou microscópio (ou imagens) e relatório."
+    ],
+    recursos: ["Jornais e revistas impressos", "Rádio ou gravações de programas de rádio", "Celular ou computador da escola para gravar", "Mapas de tipos diferentes (IBGE)", "Lupas e, se houver, microscópio; imagens de células"],
+    avaliacao: [
+      "Ordena os meios de comunicação no tempo e explica quem tinha acesso a eles (EF04HI08).",
+      "Escreve uma notícia com título, lide e fala de entrevistado em discurso direto ou indireto (EF35LP30).",
+      "Organiza os dados da pesquisa em tabela e gráfico e escreve uma conclusão (EF04MA28).",
+      "Diz quem fez um mapa e para que ele serve (EF04GE10)."
+    ],
+    inclusao: [
+      "Papéis no jornal escolhidos pelas forças de cada criança (desenho, fala, escrita, foto).",
+      "Roteiro ilustrado para a entrevista e para a apresentação.",
+      "Gráficos montados com blocos ou adesivos antes do papel."
+    ],
+    cuidados: [
+      "Fotos e gravações de crianças só com autorização dos responsáveis e sem publicar fora da escola.",
+      "Tradição oral de povos indígenas e africanos apresentada como conhecimento vivo, com o nome do povo.",
+      "Na pesquisa com as famílias, ninguém é obrigado a responder."
+    ],
+    fontes: ["drake", "jacobs", "freire", "wiggins", "zabala", "bnccInterd"]
+  },
+
+  set: {
+    semanas: 4,
+    pergunta: "O que acontece com os rios, com o lixo e com o calor da nossa cidade, e o que a turma pode fazer para cuidar do lugar onde vive?",
+    justificativa: "Setembro fecha o 3º bimestre. Geografia pede as paisagens de Mesquita (EF04GE12MESQ), a poluição dos rios e as enchentes (EF04GE15MESQ, EF04GE16MESQ), o reaproveitamento de materiais (EF04GE14MESQ) e a colaboração entre grupos (EF04GE13MESQ). Ciências trata do ciclo da matéria e do fluxo de energia (EF04CI05), dos fungos e bactérias na decomposição (EF04CI06), dos microrganismos nos alimentos e nas doenças (EF04CI07, EF04CI08). História liga os espaços públicos à natureza e às culturas (EF04HI05MESQ) e a transformação do lugar (EF04HI08MESQ). Matemática traz a temperatura e o gráfico das máximas e mínimas (EF04MA23, EF04MA24) e as medidas de comprimento, massa e capacidade (EF04MA20). Português pede o verbete e o relatório com tabelas (EF04LP23, EF04LP24) e a narrativa com ponto de vista (EF35LP29).",
+    objetivos: [
+      "Conhecer os rios de Mesquita e relacionar poluição, lixo e enchentes.",
+      "Medir a temperatura todos os dias e montar o gráfico das máximas e mínimas.",
+      "Entender o papel dos fungos e bactérias na decomposição e montar uma composteira.",
+      "Propor atitudes para evitar doenças transmitidas por microrganismos.",
+      "Escrever verbetes e relatórios com tabelas e gráficos."
+    ],
+    habilidades: [],
+    conexoes: [
+      { titulo: "Os rios da cidade", ids: ["EF04GE12MESQ", "EF04GE15MESQ", "EF04GE16MESQ", "EF04HI08MESQ", "EF04CI05"],
+        texto: "Com mapas, fotos antigas e atuais e relatos de moradores, a turma investiga um rio ou canal de Mesquita: como era, como está, por que alaga. Ciências mostra a matéria que circula e a energia que passa pelo rio." },
+      { titulo: "A composteira da turma", ids: ["EF04CI06", "EF04GE14MESQ", "EF04MA20", "EF04GE13MESQ"],
+        texto: "Restos de frutas e folhas viram adubo: a turma pesa, mede, observa fungos e bactérias trabalhando e propõe outros reaproveitamentos, em grupos que trocam tarefas." },
+      { titulo: "Termômetro da escola", ids: ["EF04MA23", "EF04MA24", "EF04LP24"],
+        texto: "Todos os dias, a temperatura máxima e a mínima no pátio e na sala vão para uma tabela e um gráfico de colunas agrupadas, que entram no relatório." },
+      { titulo: "Micróbios do bem e do mal", ids: ["EF04CI07", "EF04CI08", "EF04LP23"],
+        texto: "Iogurte, pão e vacinas mostram microrganismos úteis; a água contaminada e as mãos sujas mostram como alguns transmitem doenças. A turma escreve verbetes para a enciclopédia da classe." }
+    ],
+    fora: "",
+    criticas: ["EF35LP01", "EF35LP04", "EF04LP01", "EF04MA02", "EF04MA06"],
+    integracao: "Computação: EF04CO06 retomada no uso de planilha ou ferramenta digital para o gráfico das temperaturas, se a escola tiver. ERER: EF04HI05MESQ (espaços públicos e diferentes culturas) inclui a relação de povos indígenas e de comunidades de matriz africana com os rios e as águas, com o nome de cada povo ou tradição; o rito com água em Ensino Religioso é apresentado em várias tradições, sem hierarquizar.",
+    nota: "Semana 4: revisão e avaliação do 3º bimestre (circuito de retomada, escuta de fluência para comparar com julho, portfólio e autoavaliação, sem prova pesada).",
+    metodologias: [
+      "Estudo do meio (rio ou canal próximo, com segurança) ou estudo com fotos e mapas.",
+      "Registro diário de temperatura com termômetro.",
+      "Composteira em garrafa PET ou caixa.",
+      "Semana de revisão e avaliação em estações."
+    ],
+    recursos: ["Termômetro de ambiente", "Garrafas PET, terra, restos de frutas e folhas", "Balança de cozinha, fita métrica, copos medidores", "Material do Instituto Butantan sobre higienização das mãos", "Material da ANA sobre água", "Mapas e imagens do município (IBGE)"],
+    avaliacao: [
+      "Explica a relação entre lixo, rio e enchente (EF04GE15MESQ, EF04GE16MESQ).",
+      "Lê e registra temperaturas e monta o gráfico das máximas e mínimas (EF04MA23, EF04MA24).",
+      "Explica o papel dos fungos e bactérias na decomposição (EF04CI06).",
+      "Propõe duas atitudes de prevenção de doenças (EF04CI08).",
+      "Semana 4: escuta de fluência (EF35LP01) e circuito com as essenciais do bimestre."
+    ],
+    inclusao: [
+      "Termômetro digital ou de leitura ampliada.",
+      "Composteira com tarefas por imagens.",
+      "Verbete com modelo de partes (título, definição, detalhamento, curiosidade)."
+    ],
+    cuidados: [
+      "Visita a rio ou canal só com autorização, adultos suficientes e longe da margem; nunca tocar na água.",
+      "Composteira com luvas e lavagem das mãos; nada de carne ou laticínios.",
+      "Enchentes podem ter atingido famílias da turma: falar com cuidado e sem expor ninguém."
+    ],
+    fontes: ["drake", "jacobs", "wiggins", "zabala", "bnccInterd"]
+  }
+});
+
 /* Rotina da semana e princípios de revisão: os mesmos dos outros anos (artigos revisados por pares; ver relatório),
    ajustados à faixa de 9 e 10 anos. */
 window.SEMANA_4ANO = {

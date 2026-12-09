@@ -451,6 +451,7 @@
         ["EF04LP02", "Escrever palavras com ditongo reduzido na fala.", "Escreve certo."],
         ["EF35LP09", "Dividir um texto em parágrafos.", "Divide."],
         ["EF04MA06", "Proporção: 2 pacotes = 16 balas; 6 pacotes?", "Calcula."],
+        ["EF04MA03", "Problema: 1.250 pessoas chegaram e 380 partiram.", "Resolve."],
         ["EF04MA02", "Decompor 40.708 de dois jeitos.", "Decompõe."],
         ["EF04GE04", "Uma ligação entre campo e cidade.", "Lembra."],
         ["EF04ER03", "Um rito de passagem.", "Explica com respeito."],
@@ -479,6 +480,8 @@
         ["EF35LP03", "Ideia central da narrativa lida.", "Resume."],
         ["EF35LP01", "Reler em voz alta o trecho da segunda-feira passada.", "Lê com fluência."],
         ["EF04MA08", "Quantas combinações com 2 sucos e 3 lanches?", "Calcula."],
+        ["EF04MA01", "Ler e escrever a população de dois municípios do Rio de Janeiro.", "Lê e escreve."],
+        ["EF04GE09", "Para que direção fica o Rio de Janeiro a partir de Mesquita?", "Responde."],
         ["EF04CI01", "Uma mistura da cozinha.", "Lembra."],
         ["EF04HI09", "Uma motivação para migrar.", "Lembra."],
         ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
@@ -579,7 +582,8 @@
         ["EF04MA13", "Estação da calculadora.", "Explica a operação inversa."],
         ["EF04MA08", "Estação das combinações.", "Lista todas."],
         ["EF04MA26", "Estação do sorteio.", "Explica a chance."],
-        ["EF04MA17", "Estação das planificações.", "Associa."]], { dia: "Ter", tipo: "avaliacao" }),
+        ["EF04MA17", "Estação das planificações.", "Associa."],
+        ["EF04MA03", "Estação dos problemas de adição e subtração.", "Resolve."]], { dia: "Ter", tipo: "avaliacao" }),
       A("Circuito das outras áreas: cadeia alimentar, transformações dos materiais, migrações, campo e cidade, territórios e ritos.", [
         ["EF04CI04", "Montar uma cadeia alimentar.", "Monta e explica."],
         ["EF04CI02", "Explicar uma transformação.", "Explica."],
@@ -596,6 +600,249 @@
         ["EF35LP28", "Declamar um poema.", "Declama com expressão."],
         ["EF04GE05", "Explicar onde fica Mesquita no estado, na região e no Brasil.", "Explica o encaixe."],
         ["EF04MA21", "Mostrar figuras com a mesma área.", "Explica."]], { dia: "Sex", tipo: "avaliacao" })
+    ] }
+  ];
+
+  /* ============================================================ AGOSTO */
+  if (P.ago) P.ago.sequencia = [
+    { titulo: "Semana 1 · Do mensageiro ao celular", atividades: [
+      A("Linha do tempo da comunicação: contadores de histórias e griôs, cartas, jornal impresso, rádio, TV, internet. Com imagens e relatos de avós e vizinhos, a turma ordena os meios, discute quem tinha acesso a cada um e o que mudou na vida das pessoas.", [
+        ["EF04HI08", "Identificar as transformações dos meios de comunicação e o que significaram para diferentes grupos.", "Ordena os meios e diz quem tinha acesso."],
+        ["EF04HI07MESQ", "Perceber grandes mudanças na vida das pessoas ao longo dos anos.", "Compara a vida dos avós com a sua."]], { dia: "Seg" }),
+      A("Leitura de notícias: a turma lê notícias curtas de jornal infantil, acha a ideia central de cada uma, descobre o que a notícia dá a entender sem dizer e marca as palavras que substituem o nome do personagem principal (ele, o garoto, o estudante).", [
+        ["EF35LP03", "Identificar a ideia central da notícia.", "Resume em uma frase."],
+        ["EF35LP04", "Inferir informações implícitas.", "Justifica com pista do texto."],
+        ["EF35LP06", "Identificar sinônimos e pronomes que retomam um nome ao longo do texto.", "Liga a palavra ao nome que ela retoma."],
+        ["EF35LP05", "Inferir o sentido de palavras pelo contexto.", "Explica pela frase."]], { dia: "Ter" }),
+      A("Pesquisa com as famílias: por onde sua família recebe notícias? A turma decide as perguntas (categorias e números), coleta, organiza em tabela e faz gráfico de colunas, à mão e, se houver, no computador.", [
+        ["EF04MA28", "Fazer pesquisa com variáveis categóricas e numéricas e organizar em tabela e gráfico.", "A tabela e o gráfico batem com os dados."],
+        ["EF04MA15", "Descobrir o número que falta nas somas da tabela.", "Usa a operação inversa."]], { dia: "Qua" }),
+      A("O que é uma célula? Observar, com lupa ou microscópio (ou imagens), a casca da cebola e a pele de uma folha; desenhar o que viu e montar um relatório com desenho, legenda e tabela do que foi observado.", [
+        ["EF04CIMESQ03", "Conceituar e identificar o que é uma célula.", "Explica que os seres vivos são formados por células."],
+        ["EF04LP24", "Reproduzir tabelas e diagramas em relatórios de observação.", "O relatório tem desenho com legenda e tabela."]], { dia: "Qui" }),
+      A("Arte digital para o jornal: fotos da escola, animação simples ou cartaz digital, com a ferramenta que a escola tiver (celular, computador ou tablet); cada grupo escolhe uma ferramenta e conta por que escolheu (com o professor de Arte).", [
+        ["EF15AR26", "Explorar tecnologias e recursos digitais na criação artística.", "Usa um recurso digital com intenção."],
+        ["EF04CO06", "Usar ferramentas computacionais para criar conteúdo (texto, imagem, áudio, vídeo).", "Escolhe a ferramenta adequada e cria o conteúdo."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Ditado de 5 palavras com regras contextuais.", "Aplica a regra."],
+        ["EF35LP13", "Ditado relâmpago do mural.", "Escreve de memória."],
+        ["EF04MA02", "Decompor 70.305.", "Decompõe."],
+        ["EF04MA06", "Proporção: 3 jornais custam R$ 6; e 7?", "Calcula."],
+        ["EF04CI04", "Montar uma cadeia alimentar do rio.", "Monta."],
+        ["EF04GE06", "Um território indígena ou quilombola e por que é um direito.", "Explica."],
+        ["EF04ER06", "Respeito às diferentes formas de chamar o sagrado.", "Explica."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 2 · Notícia e entrevista", atividades: [
+      A("Jornal falado: ouvir trechos de um jornal de rádio e de uma entrevista; observar o roteiro, a fala do repórter e a do entrevistado e reescrever falas em discurso direto e indireto (Ela disse: \"...\" / Ela disse que...).", [
+        ["EF04LP17", "Conhecer o jornal falado e a entrevista e planejar o roteiro da turma.", "O roteiro tem abertura, notícias e encerramento."],
+        ["EF35LP10", "Identificar características do jornal falado e da entrevista.", "Diz como o repórter fala."],
+        ["EF35LP30", "Diferenciar discurso direto e indireto e o efeito dos verbos de dizer (afirmou, reclamou).", "Transforma uma fala de um jeito no outro."],
+        ["EF35LP11", "Perceber as variedades da fala de locutores e entrevistados de regiões diferentes, sem preconceito.", "Descreve a diferença sem rir ou corrigir."]], { dia: "Seg" }),
+      A("Oficina de palavras do jornal: reportagem, perigoso, beleza, organizar, analisar. A turma descobre a família de palavras, escreve as derivadas com -agem, -oso, -eza, -izar/-isar e confere no dicionário; ditado com regras e palavras do mural.", [
+        ["EF04LP08", "Escrever palavras derivadas com -agem, -oso, -eza, -izar/-isar.", "Escreve a derivada correta."],
+        ["EF35LP12", "Consultar o dicionário para tirar dúvida de grafia.", "Consulta quando tem dúvida."],
+        ["EF04LP03", "Escolher no dicionário o significado que serve à notícia.", "Escolhe o sentido certo."],
+        ["EF04LP01", "Grafar pelas regras de correspondência.", "Aplica a regra."],
+        ["EF04LP02", "Escrever palavras com ditongo.", "Escreve certo."],
+        ["EF35LP13", "Memorizar palavras de uso frequente.", "Escreve de memória."]], { dia: "Ter" }),
+      A("Distribuir o jornal: 240 exemplares para 12 turmas; 96 páginas em cadernos de 8. A turma resolve divisões de repartir e de medir, estimando antes e conferindo depois.", [
+        ["EF04MA07", "Resolver problemas de divisão (repartir e medir) com divisor de até dois algarismos.", "Estima, resolve e confere."],
+        ["EF04MA11", "Usar múltiplos para estimar o quociente.", "Usa a tabuada como apoio."]], { dia: "Qua" }),
+      A("Da escrita em pedra ao celular: como as primeiras comunidades guardavam e passavam informação (pinturas rupestres, como as da Serra da Capivara, no Piauí, tradição oral, primeiras escritas) e o que disso permanece hoje; como cada nova tecnologia mudou a sociedade.", [
+        ["EF04HI04MESQ", "Compreender a influência das antigas comunidades na sociedade atual.", "Dá um exemplo do que permanece."],
+        ["EF04HI06MESQ", "Usar as tecnologias para discutir transformações na sociedade.", "Explica o que uma tecnologia mudou."]], { dia: "Qui" }),
+      A("Danças do Brasil e do mundo: experimentar uma dança popular, uma de matriz africana e uma de matriz indígena (com o povo ou a origem nomeada), comparando ritmo, espaço e gestos (com o professor de Ed. Física).", [
+        ["EF35EF10", "Comparar elementos comuns e diferentes de danças populares e de matriz indígena e africana.", "Aponta uma semelhança e uma diferença."],
+        ["EF35EF11", "Usar estratégias para executar os passos.", "Executa e ajuda o colega."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF35LP01", "Leitura em voz alta de uma notícia curta.", "Lê com fluência."],
+        ["EF04LP05", "Pontuar a fala do entrevistado.", "Pontua."],
+        ["EF04MA01", "Ler e escrever números da pesquisa.", "Lê e escreve."],
+        ["EF04CIMESQ03", "O que é uma célula?", "Explica."],
+        ["EF04HI08", "Um meio de comunicação e quem tinha acesso.", "Lembra."],
+        ["EF04GE09", "Em que direção fica a banca de jornal da escola?", "Responde."],
+        ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 3 · Mapas, horários e histórias", atividades: [
+      A("Muitos mapas: político, rodoviário, de bairro, digital e mapa feito por um povo indígena (cartografia indígena, com o povo nomeado). Quem fez, para quê, o que mostra e o que não mostra. Depois, cada criança faz o mapa simples do caminho de uma notícia do bairro.", [
+        ["EF04GE10", "Comparar tipos de mapas, seus elaboradores e finalidades.", "Diz quem fez e para que serve."],
+        ["EF04GE11MESQ", "Ler, interpretar e representar o espaço em mapa simples.", "O mapa tem título, legenda e orientação."],
+        ["EF04GE09", "Usar as direções cardeais no mapa.", "Orienta o mapa."]], { dia: "Seg" }),
+      A("Leitura de um conto em primeira pessoa e outro em terceira: cenário, personagem central, conflito, resolução e quem conta a história; leitura em voz alta de um trecho ensaiado.", [
+        ["EF35LP29", "Identificar cenário, personagem, conflito, resolução e ponto de vista (1ª e 3ª pessoa).", "Diz quem conta a história em cada conto."],
+        ["EF35LP21", "Ler textos literários de forma autônoma.", "Diz por que gostou."],
+        ["EF35LP01", "Ler um trecho com fluência.", "Lê com ritmo e entonação."]], { dia: "Ter" }),
+      A("A grade do jornal falado: cada bloco tem início, término e duração; calcular quanto tempo dura o programa e quanto falta para o fim, em horas, minutos e segundos.", [
+        ["EF04MA22", "Ler e registrar intervalos de tempo em horas, minutos e segundos.", "Calcula a duração."],
+        ["EF04MA15", "Achar o tempo que falta numa igualdade.", "Resolve."]], { dia: "Qua" }),
+      A("Culturas no nosso lugar: comidas, palavras, músicas, festas e nomes de ruas do bairro que vêm de culturas diferentes (indígenas, afro-brasileiras, de outras regiões, de outros países), e as formas de expressão da espiritualidade presentes na comunidade (cantos, orações, gestos, meditação), sempre com a tradição nomeada e só com quem quiser contar. A turma faz um painel em grupos que trocam descobertas.", [
+        ["EF04GE01", "Selecionar elementos de distintas culturas nos lugares de vivência e valorizar sua contribuição.", "Cita elementos de duas culturas e diz de onde vêm."],
+        ["EF04HI10", "Relacionar esses elementos aos fluxos populacionais.", "Liga o elemento ao povo que o trouxe."],
+        ["EF04GE13MESQ", "Colaborar e trocar experiências entre grupos.", "Compartilha e escuta o outro grupo."],
+        ["EF04ER04", "Identificar formas de expressão da espiritualidade em diferentes tradições.", "Fala com respeito e sem hierarquizar."]], { dia: "Qui" }),
+      A("Vinheta do jornal falado: explorar sons do corpo, de objetos e da natureza, registrar a vinheta numa partitura inventada (desenhos e símbolos) e gravar (com o professor de Arte).", [
+        ["EF15AR15", "Explorar fontes sonoras do corpo, da natureza e de objetos.", "Usa fontes sonoras variadas."],
+        ["EF15AR16", "Registrar a música em partitura criativa e em áudio.", "O colega toca pela partitura."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP08", "Escrever 3 derivadas com -eza e -oso.", "Escreve."],
+        ["EF35LP07", "Revisar uma frase da notícia.", "Corrige."],
+        ["EF04MA07", "Repartir 84 jornais entre 7 turmas.", "Resolve."],
+        ["EF04MA03", "Resolver um problema de adição e subtração com os dados da pesquisa.", "Resolve."],
+        ["EF04CI04", "Papel do Sol na cadeia alimentar.", "Explica."],
+        ["EF04HI01", "Uma mudança e uma permanência na comunicação do bairro.", "Explica."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 4 · O jornal da turma", atividades: [
+      A("Cartas de leitores: ler cartas de reclamação publicadas em jornais e revistas infantis (quem escreve, para quem, qual o problema, que solução pede); a turma escreve cartas ao próprio jornal sobre um problema da escola e uma resposta do editor.", [
+        ["EF04LP10", "Ler e compreender cartas de reclamação.", "Identifica o problema e o pedido."],
+        ["EF04LP11", "Produzir carta de reclamação com argumentos.", "Tem argumento e proposta."],
+        ["EF35LP15", "Defender ponto de vista com argumentos.", "Argumenta com respeito."]], { dia: "Seg" }),
+      A("Escrever a notícia: título, lide (o quê, quem, quando, onde), parágrafos e fala de entrevistado; revisão em duplas com lista de conferência (parágrafo, pronomes, concordância, pontuação, ortografia).", [
+        ["EF35LP09", "Organizar a notícia em parágrafos.", "Cada parágrafo tem um assunto."],
+        ["EF35LP08", "Usar pronomes e conectivos para dar coesão.", "Evita repetições."],
+        ["EF35LP14", "Usar pronomes pessoais, possessivos e demonstrativos.", "Usa com sentido."],
+        ["EF04LP06", "Revisar a concordância verbal.", "Corrige o verbo."],
+        ["EF04LP07", "Revisar a concordância nominal.", "Corrige artigo e adjetivo."],
+        ["EF35LP07", "Revisar ortografia e pontuação.", "Corrige ao revisar."],
+        ["EF04LP05", "Pontuar a notícia e as falas (dois-pontos, travessão, aspas).", "Pontua corretamente."]], { dia: "Ter" }),
+      A("Logotipo do jornal: criar o logo com dobradura e malha, usando simetria; procurar ângulos retos e não retos nas letras e nas figuras com o esquadro ou a dobra de papel.", [
+        ["EF04MA19", "Reconhecer simetria de reflexão e usá-la no desenho.", "Desenha a metade simétrica."],
+        ["EF04MA18", "Reconhecer ângulos retos e não retos com dobraduras ou esquadros.", "Classifica os ângulos."]], { dia: "Qua" }),
+      A("Lançamento do jornal: apresentação do jornal mural e do jornal falado para outra turma, com roteiro, tempo combinado e cartazes; a plateia faz perguntas e anota as ideias principais. Um grupo grava o tutorial \"como fazer um jornal mural\".", [
+        ["EF35LP20", "Expor o trabalho com roteiro, recursos visuais e tempo planejado.", "Segue o roteiro e fala para a plateia."],
+        ["EF35LP18", "Escutar apresentações e fazer perguntas pertinentes.", "Faz pergunta ligada ao tema."],
+        ["EF35LP19", "Recuperar as ideias principais de uma apresentação.", "Anota duas ideias principais."],
+        ["EF04LP12", "Produzir tutorial em vídeo ou áudio.", "O tutorial tem materiais e passos."]], { dia: "Qui" }),
+      A("Dança para todos: a turma lembra situações de preconceito nas danças e brincadeiras (\"isso é coisa de menina\", rir de quem erra) e cria regras novas para que todos dancem e joguem (com o professor de Ed. Física).", [
+        ["EF35EF12", "Identificar injustiça e preconceito nas danças e práticas corporais e discutir alternativas.", "Propõe uma alternativa."],
+        ["EF35EF03.RJ", "Criar regras novas para a inclusão de todos no esporte.", "A regra inclui."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Corrigir 3 palavras da notícia.", "Corrige e explica a regra."],
+        ["EF35LP04", "Uma pergunta de inferência sobre uma carta de leitor.", "Responde com pista."],
+        ["EF04MA06", "Proporção: 2 páginas por notícia; 9 notícias?", "Calcula."],
+        ["EF04HI08", "Um meio de comunicação que mudou a vida das famílias.", "Explica."],
+        ["EF04GE11MESQ", "Ler o mapa simples de um colega.", "Lê e explica."],
+        ["EF04MA28", "Uma conclusão do gráfico da pesquisa.", "Escreve."],
+        ["EF04CIMESQ03", "Desenhar uma célula observada.", "Desenha e legenda."],
+        ["EF04ER03", "Um rito de passagem.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] }
+  ];
+
+  /* ============================================================ SETEMBRO */
+  if (P.set) P.set.sequencia = [
+    { titulo: "Semana 1 · Os rios da cidade", atividades: [
+      A("Os rios de Mesquita: com mapa do município, fotos antigas e atuais e relatos de moradores, a turma localiza um rio ou canal, observa a paisagem (o que é natural e o que é construído) e investiga por que há poluição e enchentes.", [
+        ["EF04GE12MESQ", "Reconhecer aspectos físicos e humanos nas paisagens de Mesquita.", "Separa elementos naturais e construídos."],
+        ["EF04GE15MESQ", "Conscientizar sobre a poluição dos rios pela ação humana.", "Cita duas causas da poluição."],
+        ["EF04GE16MESQ", "Relacionar poluição dos rios e enchentes.", "Explica como o lixo contribui para a enchente."]], { dia: "Seg" }),
+      A("Enciclopédia da turma: pesquisar, com o professor, em fontes públicas (ANA, IBGE) sobre rios e água; escrever verbetes respeitando a formatação do gênero (título, definição, detalhamento, curiosidade).", [
+        ["EF04LP23", "Reproduzir a formatação do verbete de enciclopédia.", "Tem as quatro partes."],
+        ["EF04LP22", "Produzir verbete com certa autonomia.", "A definição é clara."],
+        ["EF35LP17", "Buscar e selecionar informações com o apoio do professor.", "Seleciona informação da fonte."],
+        ["EF04LP21", "Produzir texto com base em pesquisa.", "Cita a fonte."]], { dia: "Ter" }),
+      A("Termômetro da escola: ler o termômetro, conhecer o grau Celsius e começar a tabela diária das temperaturas máxima e mínima no pátio e na sala.", [
+        ["EF04MA23", "Reconhecer temperatura como grandeza e o grau Celsius como unidade.", "Lê o termômetro."],
+        ["EF04MA24", "Registrar as máximas e mínimas diárias.", "Preenche a tabela."]], { dia: "Qua" }),
+      A("Matéria que circula, energia que passa: no rio, a folha que cai vira alimento de seres vivos e volta ao solo; a energia do Sol passa pela cadeia e não volta. A turma compara os dois caminhos num diagrama.", [
+        ["EF04CI05", "Comparar o ciclo da matéria e o fluxo de energia no ecossistema.", "Explica a diferença no diagrama."],
+        ["EF04CI04", "Montar a cadeia alimentar do rio.", "Monta e explica."]], { dia: "Qui" }),
+      A("Corpo que dança: explorar partes do corpo e o movimento inteiro e apreciar danças de contextos diferentes, inclusive danças que falam das águas, com a origem indicada (com o professor de Arte).", [
+        ["EF15AR08", "Experimentar e apreciar danças de diferentes contextos.", "Experimenta e diz de onde vem a dança."],
+        ["EF15AR09", "Relacionar partes do corpo ao todo no movimento dançado.", "Combina movimentos de partes diferentes."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP01", "Ditado com palavras do rio (enchente, margem, poluição).", "Aplica a regra."],
+        ["EF35LP03", "Ideia central de um verbete.", "Resume."],
+        ["EF04MA02", "Decompor 15.420.", "Decompõe."],
+        ["EF04MA07", "Dividir 96 garrafas em 8 grupos.", "Resolve."],
+        ["EF04HI08", "Como as notícias de enchente chegavam antes e hoje?", "Compara."],
+        ["EF04GE10", "Que mapa usar para achar o rio?", "Explica."],
+        ["EF04ER07", "Respeito às narrativas de diferentes tradições.", "Explica."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 2 · Decompositores e reaproveitamento", atividades: [
+      A("Composteira da turma: restos de frutas e folhas em garrafa PET; observar fungos e bactérias trabalhando, e propor outros reaproveitamentos de materiais na escola.", [
+        ["EF04CI06", "Relacionar fungos e bactérias à decomposição e à sua importância ambiental.", "Explica por que a decomposição é importante."],
+        ["EF04GE14MESQ", "Propor formas de reaproveitamento de materiais.", "Propõe uma forma viável na escola."]], { dia: "Seg" }),
+      A("A viagem de uma gota: cada criança cria uma narrativa em que uma gota viaja do céu ao rio e ao mar, escolhendo narrar em primeira ou terceira pessoa; revisão de pronomes, acentos e palavras do mural.", [
+        ["EF35LP25", "Criar narrativa com detalhes, sequência e marcadores de tempo e espaço.", "Tem começo, conflito e final."],
+        ["EF35LP08", "Usar pronomes e conectivos.", "Usa com sentido."],
+        ["EF04LP04", "Acentuar paroxítonas.", "Acentua certo."],
+        ["EF35LP13", "Escrever palavras frequentes.", "Escreve certo."]], { dia: "Ter" }),
+      A("Medindo a composteira: pesar os restos (gramas e quilos), medir a altura da terra e o perímetro da caixa, medir a água em mililitros e litros, comparando com medidas usadas em casa e na feira.", [
+        ["EF04MA20", "Medir e estimar comprimentos, massas e capacidades com unidades padronizadas.", "Escolhe a unidade e mede."],
+        ["EF04MA21", "Comparar a área do fundo de duas caixas na malha.", "Compara."]], { dia: "Qua" }),
+      A("Micróbios do bem e do mal: iogurte, pão e vacinas (microrganismos úteis); água contaminada, mãos sujas e mosquitos (transmissão de doenças). A turma faz o teste da tinta nas mãos e propõe atitudes de prevenção para a escola.", [
+        ["EF04CI07", "Verificar a participação de microrganismos na produção de alimentos e medicamentos.", "Dá um exemplo de microrganismo útil."],
+        ["EF04CI08", "Propor atitudes de prevenção de doenças transmitidas por microrganismos.", "Propõe duas atitudes."]], { dia: "Qui" }),
+      A("Lutas da nossa região: retomar a capoeira e experimentar lutas do contexto comunitário, planejando estratégias simples, com respeito ao colega e normas de segurança (com o professor de Ed. Física).", [
+        ["EF35EF14", "Planejar e usar estratégias básicas de lutas comunitárias e de matriz indígena e africana.", "Usa uma estratégia e respeita o colega."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF35LP01", "Leitura em voz alta do verbete.", "Lê com fluência."],
+        ["EF35LP04", "Inferência num texto sobre enchentes.", "Responde com pista."],
+        ["EF04MA24", "Qual foi o dia mais quente?", "Lê a tabela."],
+        ["EF04MA07", "Repartir 120 g de adubo em 6 vasos.", "Resolve."],
+        ["EF04HI01", "O que mudou no rio ao longo do tempo?", "Explica."],
+        ["EF04GE15MESQ", "Uma causa da poluição do rio.", "Lembra."],
+        ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 3 · Cuidar do lugar", atividades: [
+      A("Praças e rios de antes e de hoje: com fotos, mapas e relatos, a turma compara um espaço público de Mesquita no passado e no presente, quem o usava, que culturas se encontravam ali e como ele se liga a outros lugares (de onde vem a água, para onde vai o lixo).", [
+        ["EF04HI05MESQ", "Reconhecer as interações entre pessoas, natureza e culturas nos espaços públicos.", "Explica uma interação."],
+        ["EF04HI08MESQ", "Compreender a transformação do lugar e sua ligação com outros lugares.", "Liga o lugar a outro lugar."],
+        ["EF04HI01", "Reconhecer a ação humana no tempo e no espaço.", "Diz uma mudança e uma permanência."]], { dia: "Seg" }),
+      A("Carta à comunidade: a turma escreve uma carta coletiva à associação de moradores ou à direção da escola com uma proposta para cuidar do rio ou do lixo no bairro, com argumentos dos dados que reuniu.", [
+        ["EF04LP11", "Produzir carta de reclamação com problema, argumentos e proposta.", "Tem proposta."],
+        ["EF35LP15", "Defender ponto de vista com argumentos.", "Usa dados como argumento."],
+        ["EF35LP05", "Explicar palavras novas da carta pelo contexto.", "Explica."]], { dia: "Ter" }),
+      A("Gráfico das temperaturas: com as duas semanas de registro, montar o gráfico de colunas agrupadas (máxima e mínima) à mão e, se houver, no computador; calcular a diferença entre máxima e mínima e escrever a síntese.", [
+        ["EF04MA24", "Elaborar gráfico de colunas com as máximas e mínimas.", "O gráfico tem título, legenda e escala."],
+        ["EF04MA28", "Organizar os dados em tabela e gráfico agrupado.", "Escreve uma conclusão."],
+        ["EF04MA23", "Comparar temperaturas em graus Celsius.", "Diz qual é maior e quanto."]], { dia: "Qua" }),
+      A("A água em ritos de diferentes tradições: em várias religiões a água aparece em ritos (batismo cristão, abluções no islã, oferendas às águas em religiões de matriz africana, rituais de povos indígenas). A turma conhece exemplos nomeados e conversa sobre a função de cada rito e o cuidado com as águas.", [
+        ["EF04ER02", "Identificar ritos e suas funções em diferentes tradições.", "Explica a função de um rito com respeito."],
+        ["EF04GE06", "Relacionar territórios indígenas e quilombolas à proteção de rios e nascentes.", "Explica a relação."]], { dia: "Qui" }),
+      A("Teatro do rio: descobrir teatralidade no dia a dia (vozes, gestos, personagens do bairro) e montar uma cena sobre o rio que junte teatro, música da vinheta e desenhos da turma (com o professor de Arte).", [
+        ["EF15AR19", "Descobrir teatralidades na vida cotidiana.", "Imita um personagem do bairro com voz e gesto."],
+        ["EF15AR23", "Relacionar linguagens artísticas num projeto temático.", "A cena junta teatro, música e visual."],
+        ["EF15AR17", "Sonorizar a cena com vozes e sons corporais.", "Cria um som para a cena."]], { dia: "Sex" }),
+      A(RET, [
+        ["EF04LP05", "Pontuar a fala de um personagem da cena.", "Pontua."],
+        ["EF35LP07", "Revisar a carta.", "Corrige."],
+        ["EF04MA01", "Ler números grandes de habitantes de Mesquita (IBGE).", "Lê."],
+        ["EF04MA03", "Problema com a massa da composteira.", "Resolve."],
+        ["EF04CI06", "Quem decompõe as folhas?", "Explica."],
+        ["EF04GE09", "Para que lado corre o rio no mapa?", "Responde."]], { dia: "Sex", tipo: "retomada" })
+    ] },
+    { titulo: "Semana 4 · Revisão e avaliação do 3º bimestre", tipo: "avaliacao", atividades: [
+      A("Escuta de fluência (para comparar com julho) e sondagem de escrita: ler um minuto em voz alta, responder a perguntas de ideia central e inferência e escrever um verbete curto revisado.", [
+        ["EF35LP01", "Leitura em voz alta de um minuto.", "Comparar com julho."],
+        ["EF35LP03", "Ideia central.", "Comparar."],
+        ["EF35LP04", "Inferência.", "Comparar."],
+        ["EF04LP01", "Ditado com regras.", "Comparar com julho."],
+        ["EF35LP13", "Palavras frequentes.", "Comparar."],
+        ["EF04LP23", "Verbete revisado.", "Tem as partes do gênero."]], { dia: "Seg", tipo: "avaliacao" }),
+      A("Circuito de Matemática: decomposição, divisão, frações simples, tempo, temperatura e gráfico, simetria.", [
+        ["EF04MA02", "Estação da decomposição.", "Decompõe."],
+        ["EF04MA07", "Estação da divisão.", "Resolve."],
+        ["EF04MA20", "Estação das medidas.", "Mede com a unidade adequada."],
+        ["EF04MA22", "Estação do tempo.", "Calcula a duração."],
+        ["EF04MA24", "Estação do gráfico de temperaturas.", "Lê e conclui."],
+        ["EF04MA19", "Estação da simetria.", "Completa a figura."]], { dia: "Ter", tipo: "avaliacao" }),
+      A("Circuito das outras áreas: células, decomposição, prevenção de doenças, meios de comunicação, rios e enchentes, mapas e ritos.", [
+        ["EF04CIMESQ03", "O que é uma célula.", "Explica."],
+        ["EF04CI06", "Decomposição.", "Explica."],
+        ["EF04CI08", "Prevenção de doenças.", "Propõe atitudes."],
+        ["EF04HI08", "Meios de comunicação no tempo.", "Ordena."],
+        ["EF04HI01", "Mudança e permanência no lugar.", "Explica."],
+        ["EF04GE16MESQ", "Poluição e enchente.", "Explica."],
+        ["EF04GE10", "Tipos de mapas.", "Compara."],
+        ["EF04ER02", "Um rito e sua função.", "Explica com respeito."]], { dia: "Qua", tipo: "avaliacao" }),
+      A("Portfólio e autoavaliação: o jornal, o relatório das células, a narrativa da gota, a carta e o gráfico das temperaturas; cada criança escolhe um trabalho e diz o que aprendeu e o que quer melhorar.", [
+        ["EF35LP25", "Reler a narrativa.", "Reconhece o avanço."],
+        ["EF04MA28", "Explicar o próprio gráfico.", "Explica."],
+        ["EF15AR26", "Comentar a criação digital do grupo.", "Explica escolhas."]], { dia: "Qui", tipo: "avaliacao" }),
+      A("Mostra do bimestre: o jornal falado, a cena do rio e a composteira apresentados a outra turma; a turma explica o que pode ser feito para cuidar dos rios.", [
+        ["EF35LP20", "Apresentar com roteiro.", "Segue o roteiro."],
+        ["EF04GE14MESQ", "Explicar uma forma de reaproveitamento.", "Explica."],
+        ["EF15AR23", "Apresentar a cena com várias linguagens.", "Participa."]], { dia: "Sex", tipo: "avaliacao" })
     ] }
   ];
 
