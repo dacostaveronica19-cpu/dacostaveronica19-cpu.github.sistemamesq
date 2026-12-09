@@ -1101,7 +1101,7 @@
         "\n\nMETODOLOGIAS\n" + bl(p.metodologias) + "\n\nERER E COMPUTAÇÃO\n" + p.integracao,
       recursos: bl(p.recursos), avaliacao: bl(p.avaliacao),
       observacoes: "Inclusão:\n" + bl(p.inclusao) + "\n\nCuidados:\n" + bl(p.cuidados) + (p.nota ? "\n\n" + p.nota : "") +
-        "\n\nProposta do Sistema Mesquita · sugestão do app, validar com a equipe pedagógica.",
+        "\n\nProposta do Currículo Digital · sugestão do app, validar com a equipe pedagógica.",
       habilidades: [...p.habilidades],
       atividades: p.sequencia.flatMap(s => s.atividades.map(a => ({
         t: textoAtivProp(s, a), habs: a.hab.map(x => x[0]),
@@ -1217,7 +1217,7 @@
       <h2>Atividade</h2><p>${esc(x.t)}</p>
       ${htmlAula(x, true)}
       <h2>Situação da aula</h2><p>☐ Realizada &nbsp; ☐ Em desenvolvimento &nbsp; ☐ Não desenvolvida &nbsp;&nbsp; Observações: ____________________________________________</p>
-      <div class="rodape">Sugestão do app (não é texto oficial; validar com a equipe pedagógica). Gerado no Sistema Mesquita (versão de teste) · Habilidades: BNCC, Deliberação CME 41/2022 e Currículo integrado de Computação e ERER de Mesquita.</div></div>`;
+      <div class="rodape">Sugestão do app (não é texto oficial; validar com a equipe pedagógica). Gerado no Currículo Digital de Mesquita (versão de teste) · Habilidades: BNCC, Deliberação CME 41/2022 e Currículo integrado de Computação e ERER de Mesquita.</div></div>`;
   }
   function cliqueAula(e) {
     const imp = e.target.closest("[data-imp-aula]");
@@ -1250,8 +1250,8 @@
         `<tr><td>A${i + 1}</td><td>${esc(a.t)}</td><td>${a.habs.filter(id => p.habilidades.includes(id)).map(id => `<b>${id}</b>${a.como && a.como[id] ? ": " + esc(a.como[id]) : ""}`).join("<br>")}</td>${cumprimento(p).marc ? `<td>${a.sit ? SIT[a.sit][0] + (a.sitD ? " (" + dtCurta(a.sitD) + ")" : "") : "—"}</td>` : ""}</tr>`).join("")}</table>` : ""}
       ${bloco("Objetivos de aprendizagem", p.objetivos)}${bloco("Metodologia / sequência de atividades", p.metodologia)}
       ${bloco("Recursos", p.recursos)}${bloco("Avaliação", p.avaliacao)}${bloco("Observações / adaptações", p.observacoes)}
-      ${p.proposta ? `<div class="rodape">Baseado na proposta mensal do Sistema Mesquita: sugestão do app, validar com a equipe pedagógica.</div>` : ""}
-      <div class="rodape">Gerado no Sistema Mesquita (versão de teste) · Habilidades: BNCC, Deliberação CME 41/2022 e Currículo integrado de Computação e ERER de Mesquita.</div></div>`;
+      ${p.proposta ? `<div class="rodape">Baseado na proposta mensal do Currículo Digital: sugestão do app, validar com a equipe pedagógica.</div>` : ""}
+      <div class="rodape">Gerado no Currículo Digital de Mesquita (versão de teste) · Habilidades: BNCC, Deliberação CME 41/2022 e Currículo integrado de Computação e ERER de Mesquita.</div></div>`;
   }
   function montarDoc(p) {
     let d = $("#impressao");
@@ -1323,5 +1323,20 @@
   window.addEventListener("hashchange", rotear);
   atualizarContador();
   rotear();
-  if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+  /* Voltar ao topo: aparece depois de rolar um pouco */
+  const botaoTopo = $("#topo-btn");
+  window.addEventListener("scroll", () => { botaoTopo.hidden = window.scrollY < 400; }, { passive: true });
+  botaoTopo.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+  /* Atualização automática: o app procura versão nova ao abrir e ao voltar para ele; quando chega, recarrega sozinho (os planos ficam salvos no aparelho) */
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    const tinhaControle = !!navigator.serviceWorker.controller;
+    let recarregou = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!tinhaControle || recarregou) return;
+      recarregou = true; location.reload();
+    });
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(reg => {
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) reg.update().catch(() => {}); });
+    }).catch(() => {});
+  }
 })();
